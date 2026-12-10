@@ -1,0 +1,53 @@
+/* Game state words: the session name, packet and key slots, the bone keys, the game mode, the saved settings
+   record, the sound requests, the screen effects, the player's steering and the mouse (were HGSIM.DLL .data). */
+#include "state9.h"
+
+uint32_t g_cdTrackRead = 0x0;
+uint32_t g_moveStarted = 0x0;
+uint32_t g_onceDone = 0x0;
+uint32_t g_stateFiveCount = 0x0;
+SkyPhase g_skyPhases[4] = {{4, 2715}, {0, 2715}, {4, 3620}, {8, 2715}};
+int32_t g_skyPhase = -1;
+float g_soundPanScale = 0.00548999989f;
+float g_gravity = 0.0296f;
+float g_massScale = 1.0f;
+int32_t g_dayLength = 86400;
+int32_t g_yearDays = 365;
+int32_t g_temperature = 25;
+int32_t g_packetSlot = 0;
+uint32_t g_modelsLoaded = 0;
+uint32_t g_animBoneKeys[4] = {0};
+void * g_settingsRecord = {0};
+float g_fxScale = 0.0f;
+uint32_t g_ownMarkOn = 0;
+uint32_t g_regenShown = 0;
+UnitPtr g_selectedUnit = {0};
+uint32_t g_selectedPlayer = 0;
+void * g_widgetsLeft = {0};
+uint32_t g_forceFeedback = 0;
+struct ScreenNoise * g_screenNoiseX = {0};
+struct ScreenNoise * g_screenNoiseY = {0};
+uint32_t g_matchKills = 0;
+uint32_t g_key2cPressed = 0;
+uint32_t g_objectFileReload = 0;
+uint32_t g_alarmOn = 0;
+uint32_t g_unitRequests = 0;
+uint32_t g_missionOver = 0;
+uint32_t g_mechKind = 0;
+uint32_t g_steerOn = 0;
+uint32_t g_analogSeen = 0;
+float g_steerOffset = 0.0f;
+uint32_t g_objectsRestore = 0;
+uint32_t g_cheatUsed = 0;
+uint32_t g_sideTextShown = 0;
+void * g_mouseAxisTexts[2] = {0};
+void * g_mouseButtonTexts[3] = {0};
+void * g_mouseAxisShort[2] = {0};
+void * g_mouseButtonShort[3] = {0};
+ProjFileEntry g_projectFiles[200] = {0};
+int32_t g_gameMode = 0;
+int32_t g_modeRequest = 0;
+char g_pathBuffer[0x100] = {0};
+char g_emptyText[4] = {0};
+RadioRequest g_soundRequests[8] = {0};
+TargetRecord g_slotTable[254] = {0};

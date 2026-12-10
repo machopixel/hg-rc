@@ -1,0 +1,70 @@
+/* Small tables and flags of the game code: animation bones, world file tags, chunk tags (were HGSIM.DLL .data). */
+#include "tables9.h"
+void * g_keyNames[125] = {"*Esc", "*One", "*Two", "*Three", "*Four", "*Five", "*Six", "*Seven", "*Eight", "*Nine", "*Zero", "Minus", "Equal", "*Backspace", "Tab", "*Q", "*W", "*E", "*R", "*T", "Y", "*U", "*I", "*O", "*P", "LeftBracket", "RightBracket", "Enter", "LeftControl", "*A", "*S", "D", "*F", "G", "H", "J", "*K", "*L", "*Semicolon", "*Quote", "*BackQuote", "LeftShift", "*BackSlash", "Z", "*X", "*C", "*V", "*B", "*N", "*M", "Comma", "Period", "*Slash", "RightShift", "GreyStar", "", "Space", "CAPSLock", "*F1", "*F2", "*F3", "*F4", "*F5", "*F6", "*F7", "*F8", "*F9", "*F10", "NUMLock", "ScrollLock", "Home", "UpArrow", "PageUp", "GreyMinus", "LeftArrow", "Keypad5", "RightArrow", "GreyPlus", "End", "DownArrow", "PageDown", "Insert", "Delete", "SYSREQ", "KeypadEnter", "LeftBackSlash", "*F11", "F12", "GreySlash", "PA1", "F13", "F14", "F15", "GreyHome", "GreyUpArrow", "GreyPageUp", "GreyLeftArrow", "GreyRightArrow", "GreyEnd", "GreyDownArrow", "GreyPageDown", "GreyInsert", "GreyDelete", "F21", "F22", "F23", "F24", "UNNAMED_1", "EraseEOF", "", "CopyPlay", "RightCtrl", "", "CRSel", "", "EXSel", "UNAMED_2", "Clear", "Shift", "Control", "", "", "", "", ""};
+const WorldChunks g_worldChunks = {.names = {"bwd", "rev", "dtbl", "planet", "palette_grp", "terrain", "planet", "light", "window", "start", "now", "scenario_table", "mission_table", "gp_chassis_table", "3dbitmap_prj", "3dbitmap_idlist", "3dbitmap_sec", "3dbitmap_enable", "frame_prj", "horizon_map", "ground_map", "sky_map", "polyoffset", "block_xform", "rep", "endrep", "block", "elseblock", "endblock", "object", "animfile", "scrounge", "thing", "gamepiece", "cptfile", "pitfile", "vptfile", "hudfile", "mgdfile", "eyeobj", "gamething", "objloc", "booyowthing", "xplode", "navpoint", "navobject", "lightobj", "task", "position", "rotate", "include", "group", "gpspec", "mangle_off", "mangle_on", "goal_on", "goal_off", "anim_2d", "star", "view", "pof", "affiliation", "orders", "music", "animsound", "luma", "path", "formation", "hidden_text", "planet_desc", "star_desc", "startupscreen", "hgexplode", "projectile"}, .after = {0x445742, 0x0}, .tags = {0x445742, 0x564552, 0x4c425444, 0x544e4c50, 0x474c4150, 0x52524554, 0x4d494c43, 0x4554494c, 0x50535756, 0x54535756, 0x54494e49, 0x4c425453, 0x4c42544d, 0x4c425447, 0x4a504d42, 0x44494d42, 0x43455342, 0x4e454d42, 0x4a525046, 0x4d5a5248, 0x4d444e47, 0x4d594b53, 0x4f474c50, 0x584b4c42, 0x52504552, 0x52444e45, 0x4b4c42, 0x42534c45, 0x42444e45, 0x4a424f, 0x4d494e41, 0x47524353, 0x474e4854, 0x5047, 0x46545043, 0x46544950, 0x46545056, 0x46445548, 0x4644474d, 0x4f455945, 0x5447, 0x4c4a424f, 0x47485442, 0x4f4c5058, 0x5056414e, 0x4f56414e, 0x4f54494c, 0x4b5354, 0x534f50, 0x544f52, 0x4c434e49, 0x505247, 0x535047, 0x46464f4d, 0x4e4f4d, 0x4e4f47, 0x46464f47, 0x324d4e41, 0x52415453, 0x57454956, 0x4f464f50, 0x4c464641, 0x5244524f, 0x4953554d, 0x444e5341, 0x4c42544c, 0x4c425450, 0x4c425446, 0x54585448, 0x43534450, 0x43534453, 0x53505553, 0x4e475043, 0x544c4950, 0x48434554, 0x5357454e, 0x544e5443, 0x52535344, 0x544c484d, 0x544c4e57, 0x544c4854, 0x4c484d53, 0x4c4e5753, 0x544c5450, 0x54534c53, 0x54534c46, 0x52485457, 0x4f4d4d41, 0x54494c4d, 0x4f4d4143, 0x50555145, 0x54554c4d, 0x54554c54, 0x47415442, 0x47415445, 0x50584748, 0x54424748}};
+const char g_dismountAnimNames[3][16][12] = {
+    {"DNWSTAND", "DNWSTEPL", "DNWSTEPR", "DNWCRWCH", "DNWFALLF", "DNWFALLB", "DNWWALKF", "DNWWALKB", "DNWWFSSL", "DNWWFSSR", "DNWWBSSL", "DNWWBSSR", "DNWRUNIN", "DNWRNSSL", "DNWRNSSR", "DNWDEADS"},
+    {"DRFSTAND", "DRFSTEPL", "DRFSTEPR", "DRFCRWCH", "DRFFALLF", "DRFFALLB", "DRFWALKF", "DRFWALKB", "DRFWFSSL", "DRFWFSSR", "DRFWBSSL", "DRFWBSSR", "DRFRUNIN", "DRFRNSSL", "DRFRNSSR", "DRFDEADS"},
+    {"DBZSTAND", "DBZSTEPL", "DBZSTEPR", "DBZCRWCH", "DBZFALLF", "DBZFALLB", "DBZWALKF", "DBZWALKB", "DBZWFSSL", "DBZWFSSR", "DBZWBSSL", "DBZWBSSR", "DBZRUNIN", "DBZRNSSL", "DBZRNSSR", "DBZDEADS"},
+};
+char g_animBoneIds[4][0x20] = {"XXXXTRHP", "XXXXTRSO", "XXXXRASH", "XXX1HDHD"};
+uint32_t g_animBoneRashOn = 0x1;
+float g_quatIdentity[4] = {0.0f, 0.0f, 0.0f, 1.0f};
+char g_animNames[3][22][12] = {{"GNWSTAND", "GNWSTEPL", "GNWSTEPR", "GNWCRWCH", "GNWFALLF", "GNWFALLB", "GNWGRNAD", "GNWSKATE", "GNWWALKF", "GNWWALKB", "GNWWFSSL", "GNWWFSSR", "GNWWBSSL", "GNWWBSSR", "GNWWFGRN", "GNWWBGRN", "GNWRUNIN", "GNWRNSSL", "GNWRNSSR", "GNWRNGRN", "GNWLANDN", "GNWSKGRN"}, {"GRFSTAND", "GRFSTEPL", "GRFSTEPR", "GRFCRWCH", "GRFFALLF", "GRFFALLB", "GRFGRNAD", "GRFSKATE", "GRFWALKF", "GRFWALKB", "GRFWFSSL", "GRFWFSSR", "GRFWBSSL", "GRFWBSSR", "GRFWFGRN", "GRFWBGRN", "GRFRUNIN", "GRFRNSSL", "GRFRNSSR", "GRFRNGRN", "GRFLANDN", "GRFSKGRN"}, {"GBZSTAND", "GBZSTEPL", "GBZSTEPR", "GBZCRWCH", "GBZFALLF", "GBZFALLB", "GBZGRNAD", "GBZSKATE", "GBZWALKF", "GBZWALKB", "GBZWFSSL", "GBZWFSSR", "GBZWBSSL", "GBZWBSSR", "GBZWFGRN", "GBZWBGRN", "GBZRUNIN", "GBZRNSSL", "GBZRNSSR", "GBZRNGRN", "GBZLANDN", "GBZSKGRN"}};
+uint32_t g_chunkTags[10] = {0x504741, 0x50474d, 0x474553, 0x53494c54, 0x54414441, 0x4b544e41, 0x4c464e41, 0x494a424f, 0x444943, 0x534e4943};
+uint32_t g_tagPofChunk = 0x5f464f50;
+void * g_fileExtensions[54] = {g_fileExtWAV, g_fileExtXEL, g_fileExtXYC, g_fileExtSHP, g_fileExtFONT, g_fileExtMENU, g_fileExtDISP, g_fileExtXMID, g_fileExtCOL, g_fileExtTABL, g_fileExtWTB, g_fileExtTEXT, g_fileExt3DI, g_fileExtMGI, g_fileExtHDI, g_fileExtCPIT, g_fileExtVPT, g_fileExtMPIT, g_fileExtBWD, g_fileExtVER, g_fileExtAIT, g_fileExtMEK, g_fileExtTBL, g_fileExtMUS, g_fileExtGIF, g_fileExtNTXT, g_fileExtPCX, g_fileExtSfl, g_fileExtXel, g_fileExtXyc, g_fileExtShp, g_fileExtFnt, g_fileExtDll, g_fileExtDllB, g_fileExtXmi, g_fileExtCol, g_fileExtTbl, g_fileExtWtb, g_fileExtXxt, g_fileExt3di, g_fileExtMgi, g_fileExtHdi, g_fileExtCpi, g_fileExtVpi, g_fileExtPit, g_fileExtBwd, g_fileExtAit, g_fileExtMek, g_fileExtLum, g_fileExtMus, g_fileExtGif, g_fileExtTxt, g_fileExtPcx, g_fileExtLut};
+char g_fileExtWAV[4] = "WAV";
+char g_fileExtXEL[4] = "XEL";
+char g_fileExtXYC[4] = "XYC";
+char g_fileExtSHP[4] = "SHP";
+char g_fileExtFONT[8] = "FONT";
+char g_fileExtMENU[8] = "MENU";
+char g_fileExtDISP[8] = "DISP";
+char g_fileExtXMID[8] = "XMID";
+char g_fileExtCOL[4] = "COL";
+char g_fileExtTABL[8] = "TABL";
+char g_fileExtWTB[4] = "WTB";
+char g_fileExtTEXT[8] = "TEXT";
+char g_fileExt3DI[4] = "3DI";
+char g_fileExtMGI[4] = "MGI";
+char g_fileExtHDI[4] = "HDI";
+char g_fileExtCPIT[8] = "CPIT";
+char g_fileExtVPT[4] = "VPT";
+char g_fileExtMPIT[8] = "MPIT";
+char g_fileExtBWD[4] = "BWD";
+char g_fileExtVER[4] = "VER";
+char g_fileExtAIT[4] = "AIT";
+char g_fileExtMEK[4] = "MEK";
+char g_fileExtTBL[4] = "TBL";
+char g_fileExtMUS[4] = "MUS";
+char g_fileExtGIF[4] = "GIF";
+char g_fileExtNTXT[8] = "NTXT";
+char g_fileExtPCX[4] = "PCX";
+char g_fileExtSfl[8] = ".sfl";
+char g_fileExtXel[8] = ".xel";
+char g_fileExtXyc[8] = ".xyc";
+char g_fileExtShp[8] = ".shp";
+char g_fileExtFnt[8] = ".fnt";
+char g_fileExtDll[8] = ".dll";
+char g_fileExtDllB[8] = ".dll";
+char g_fileExtXmi[8] = ".xmi";
+char g_fileExtCol[8] = ".col";
+char g_fileExtTbl[8] = ".tbl";
+char g_fileExtWtb[8] = ".wtb";
+char g_fileExtXxt[8] = ".xxt";
+char g_fileExt3di[8] = ".3di";
+char g_fileExtMgi[8] = ".mgi";
+char g_fileExtHdi[8] = ".hdi";
+char g_fileExtCpi[8] = ".cpi";
+char g_fileExtVpi[8] = ".vpi";
+char g_fileExtPit[8] = ".pit";
+char g_fileExtBwd[8] = ".bwd";
+char g_fileExtAit[8] = ".ait";
+char g_fileExtMek[8] = ".mek";
+char g_fileExtLum[8] = ".lum";
+char g_fileExtMus[8] = ".mus";
+char g_fileExtGif[8] = ".gif";
+char g_fileExtTxt[8] = ".txt";
+char g_fileExtPcx[8] = ".pcx";
+char g_fileExtLut[8] = ".lut";

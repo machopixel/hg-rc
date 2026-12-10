@@ -1,0 +1,42 @@
+/* Read-only float, double and integer constants of the game code, named by value (were HGSIM.DLL .rdata). */
+#include "consts9.h"
+
+float g_unitK1Point52588Em5 = 1.52587891e-05f;
+float g_unitKMinus0Point015625 = -0.015625f;
+float g_shotKFour = 4.0f;
+float g_shotK16 = 16.0f;
+const float g_unitKOneAndHalf = 1.5f;
+const float g_unitKTwo = 2.0f;
+const float g_unitKZero = 0.0f;
+const float g_unitK0Point015625 = 0.015625f;
+const float g_unitKTiny = 1.00000001e-07f;
+const float g_unitK45 = 45.0f;
+const float g_unitK181 = 181.0f;
+const float g_shotKHalfC = 0.5f;
+const float g_shotK3000 = 3000.0f;
+const float g_shotKHundred = 100.0f;
+const float g_shotKZero = 0.0f;
+const float g_shotK500 = 500.0f;
+const float g_shotK300 = 300.0f;
+const float g_shotKFourB = 4.0f;
+const float g_shotKHalfD = 0.5f;
+const float g_shotKTwoB = 2.0f;
+const float g_shotKZeroC = 0.0f;
+const float g_shotKZeroD = 0.0f;
+const float g_shotKMinusHuge = -3.39999995e+38f;
+const float g_shotKTinyB = 1.00000001e-07f;
+const float g_shotK28000 = 28000.0f;
+const float g_shotK8000 = 8000.0f;
+const float g_shotKZeroE = 0.0f;
+const float g_shotKHuge = 3.39999995e+38f;
+const float g_viewK90 = 90.0f;
+const float g_aimKFour = 4.0f;
+const float g_aimKHalf = 0.5f;
+const double g_aimK0Point8 = 0.8;
+const float g_aimKHundred = 100.0f;
+const float g_aimKZeroB = 0.0f;
+const float g_aimKTwo = 2.0f;
+const float g_aimK175000 = 175000.0f;
+const float g_aimKTwoB = 2.0f;
+const float g_aimKOne = 1.0f;
+const float g_aimKTwoC = 2.0f;

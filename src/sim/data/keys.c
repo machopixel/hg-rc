@@ -1,0 +1,17 @@
+/* The data the game's key handlers use (see keys.h). Starting values: the DLL's stored data. */
+#include "keys.h"
+
+const char g_soundAfxhdmsb[12] = "AFXHDMSB";
+const char g_soundAfxhdwps[12] = "AFXHDWPS";
+
+const char g_cacheLogName[16] = "cache.log";
+const int32_t g_extendedKeys[0x59] = {
+    [0x1c] = 0x55, [0x1d] = 0x70, [0x35] = 0x59, [0x38] = 0x71, [0x45] = 0x45, [0x47] = 0x5e, [0x48] = 0x5f,
+    [0x49] = 0x60, [0x4b] = 0x61, [0x4d] = 0x62, [0x4f] = 0x63, [0x50] = 0x64, [0x51] = 0x65, [0x52] = 0x66,
+    [0x53] = 0x67, [0x57] = 0x57, [0x58] = 0x58,
+};
+int32_t g_autoEject = 1;
+int32_t g_debugKillSystem = -1;
+int32_t g_debugKillKind = -1;
+ScreenRect g_shapePane = { 0, 0, 0x6666, 0x10000, 0x999a };
+int32_t g_shapePaneUnfitted = 1;

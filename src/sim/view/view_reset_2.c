@@ -1,0 +1,52 @@
+#include <stdint.h>
+#include "../data/units.h"
+#include "../misc/fns_1004.h"
+#include "../net/net_send.h"
+#include "camera_mode.h"
+#include "../input/input_command.h"
+#include "../util/access.h"
+#include "view.h"
+#include "../net/hud_save.h"
+#include "../ai/radio_expire.h"
+#include "../misc/menu_key.h"
+#include "../menu/input_key.h"
+#include "../hud/hud_draw_9.h"
+#include "../menu/fns.h"
+#include "../hud/hud_restore_2.h"
+#include "../misc/filerec_copy.h"
+#include "../files/crt_f.h"
+#include "../net/gear_respawn.h"
+#include "../data/input.h"
+#include "../data/netgame.h"
+#include "../data/views.h"
+#include "../data/menu.h"
+#include "../data/renderstate.h"
+#include "../data/texts.h"
+#include "../data/strings9.h"
+#include "../data/game9.h"
+#include "../data/sim9.h"
+#include "../data/state9.h"
+#include "../data/hud9.h"
+#include "../data/records9.h"
+#include "../data/records10.h"
+#include "../crt/crt_f_4.h"
+#include "../debug/cheat_on.h"
+#include "../gear/animplayer_play.h"
+#include "../gear/gear_on.h"
+#include "../gear/gear_respawn.h"
+#include "../hud/hud_save.h"
+#include "../hud/hudobj_next.h"
+#include "../input/input_key.h"
+#include "../menu/menu_mission.h"
+#include "../render/sky_set_2.h"
+#include "../sound/radio_expire.h"
+#include "state.h"
+#include "view_reset_2.h"
+
+// FUNCTION: HGSIM12 0x10089c60
+void __cdecl View_ResetModes12(void)
+{
+    g_gameMode = (int32_t)(u32a)(0);
+    g_modeRequest = (int32_t)(u32a)(1);
+    g_viewModes.previous = 0;
+}
